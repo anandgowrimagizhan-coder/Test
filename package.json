@@ -1,0 +1,30 @@
+{
+  "name": "pdf-to-xlsx-converter",
+  "version": "1.0.0",
+  "description": "Clean, minimalist PDF to XLSX converter webapp",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anandgowrimagizhan-coder/Test.git"
+  },
+  "keywords": ["pdf", "xlsx", "converter", "react"],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/anandgowrimagizhan-coder/Test/issues"
+  },
+  "homepage": "https://github.com/anandgowrimagizhan-coder/Test#readme",
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "vite": "^7.3.1"
+  }
+}
